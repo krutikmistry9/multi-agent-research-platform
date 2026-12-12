@@ -12,6 +12,21 @@ if str(ROOT) not in sys.path:
 
 import streamlit as st
 
+import os
+import streamlit as st
+
+SECRET_KEYS = (
+    "GEMINI_API_KEY",
+    "GEMINI_MODEL",
+    "GEMINI_EMBEDDING_MODEL",
+    "GOOGLE_GENAI_API_VERSION",
+    "TAVILY_API_KEY",
+)
+
+for key in SECRET_KEYS:
+    if key in st.secrets:
+        os.environ[key] = str(st.secrets[key])
+
 st.set_page_config(page_title="Research Intelligence | Multi-Agent AI", page_icon="🔬", layout="wide", initial_sidebar_state="expanded")
 
 # Expose cloud secrets to the backend, which reads os.environ.
