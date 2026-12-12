@@ -1,0 +1,5 @@
+[
+  {"query":"What are the documented risks of AI hallucinations?", "relevant_source_ids":[], "reference_claims":[]},
+  {"query":"How does semantic search differ from keyword search?", "relevant_source_ids":[], "reference_claims":[]},
+  {"query":"What is retrieval-augmented generation?", "relevant_source_ids":[], "reference_claims":[]}
+]
