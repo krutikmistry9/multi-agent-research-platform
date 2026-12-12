@@ -4,9 +4,6 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io/)
 [![LangChain](https://img.shields.io/badge/LangChain-0.1+-orange.svg)](https://www.langchain.com/)
-[![GitHub stars](https://img.shields.io/github/stars/josephsenior/Multi-Agent-Research-Platform.svg?style=social)](https://github.com/josephsenior/Multi-Agent-Research-Platform)
-[![GitHub forks](https://img.shields.io/github/forks/josephsenior/Multi-Agent-Research-Platform.svg?style=social)](https://github.com/josephsenior/Multi-Agent-Research-Platform)
-[![GitHub issues](https://img.shields.io/github/issues/josephsenior/Multi-Agent-Research-Platform.svg)](https://github.com/josephsenior/Multi-Agent-Research-Platform)
 
 A research platform where multiple specialized AI agents work together to conduct thorough research, verify facts, synthesize information, and generate well-structured reports with proper citations. Think of it as having a team of research assistants, each with their own expertise, collaborating on your research questions.
 
